@@ -2,28 +2,28 @@
 class Skl < Formula
   desc "Install agent skills from your own git repo, per project"
   homepage "https://github.com/Priyadharshan0903/SkillLab"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Priyadharshan0903/SkillLab/releases/download/v0.1.0/skl_0.1.0_darwin_arm64.tar.gz"
-      sha256 "ad627839a53fe52f8c823953335b3e4625bfecaafc3b5dd7753a73339c3fcba0"
+      url "https://github.com/Priyadharshan0903/SkillLab/releases/download/v0.2.0/skl_0.2.0_darwin_arm64.tar.gz"
+      sha256 "b295426fa601ae527f0c118279dba5e99c981ffd7ed7459f7126e98d67aaa0d5"
     end
     on_intel do
-      url "https://github.com/Priyadharshan0903/SkillLab/releases/download/v0.1.0/skl_0.1.0_darwin_amd64.tar.gz"
-      sha256 "48a79bc723197132668966eb4f4153a60381303727fe72347c9bcd7d83f3ea0a"
+      url "https://github.com/Priyadharshan0903/SkillLab/releases/download/v0.2.0/skl_0.2.0_darwin_amd64.tar.gz"
+      sha256 "0f93fdc27d048006358f3a654863cc403b9dd1c3ab2e55f1d7745f340062d3c2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Priyadharshan0903/SkillLab/releases/download/v0.1.0/skl_0.1.0_linux_arm64.tar.gz"
-      sha256 "fcb15df25adcbbefe3fdf2e52d87031922b222bd432d1dbc16ce0b77e4c1434d"
+      url "https://github.com/Priyadharshan0903/SkillLab/releases/download/v0.2.0/skl_0.2.0_linux_arm64.tar.gz"
+      sha256 "707cf3b635727872821529c861864f67f305e443901f0ff5706e8c8d80b63f1b"
     end
     on_intel do
-      url "https://github.com/Priyadharshan0903/SkillLab/releases/download/v0.1.0/skl_0.1.0_linux_amd64.tar.gz"
-      sha256 "c3669b17d4dba9efc311a687f0994dc5745264748f027d89e5d76ecfb6339959"
+      url "https://github.com/Priyadharshan0903/SkillLab/releases/download/v0.2.0/skl_0.2.0_linux_amd64.tar.gz"
+      sha256 "c09e523577d172333e11721b37de8c33c85f3142cc577e6da29269a631f18cef"
     end
   end
 
